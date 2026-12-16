@@ -1,16 +1,13 @@
 
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Eski Çarşı resmi web sitesi. Gizlilik politikası ve oyuncu destek sayfası.">
-  <title>Eski Çarşı | Resmi Site</title>
-
+  <meta name="description" content="Discover the past and build your own antique shop in Eski Çarşı.">
+  <title>Eski Çarşı | Official Website</title>
   <style>
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -34,37 +31,15 @@
       text-align: center;
     }
 
-    .logo {
-      font-size: 52px;
-      margin-bottom: 10px;
-    }
-
-    h1 {
-      color: #d8b879;
-      font-size: 38px;
-      margin: 0 0 12px;
-    }
-
-    .subtitle {
-      color: #c8bda9;
-      font-size: 17px;
-      margin-bottom: 35px;
-    }
+    .logo { font-size: 44px; }
+    h1 { color: #d8b879; font-size: 38px; margin: 10px 0; }
+    h2 { color: #d8b879; font-size: 25px; }
+    p { line-height: 1.8; font-size: 16px; }
 
     .divider {
-      height: 1px;
-      background: #514632;
-      margin: 30px 0;
-    }
-
-    h2 {
-      color: #d8b879;
-      font-size: 23px;
-    }
-
-    p {
-      line-height: 1.8;
-      color: #e0d8ca;
+      border: 0;
+      border-top: 1px solid #514632;
+      margin: 38px 0 28px;
     }
 
     .links {
@@ -72,76 +47,58 @@
       justify-content: center;
       flex-wrap: wrap;
       gap: 15px;
-      margin-top: 30px;
+      margin: 32px 0;
     }
 
-    .links a {
+    a.button {
       display: inline-block;
       padding: 13px 22px;
-      border: 1px solid #b58b4b;
-      border-radius: 8px;
-      color: #e5bd75;
+      color: #d8b879;
       text-decoration: none;
-      transition: 0.2s;
+      border: 1px solid #b58b42;
+      border-radius: 8px;
+      transition: background .2s;
     }
 
-    .links a:hover {
-      background: #b58b4b;
-      color: #171714;
-    }
+    a.button:hover { background: #393126; }
 
     footer {
-      margin-top: 40px;
-      padding-top: 20px;
       border-top: 1px solid #514632;
-      color: #a99b84;
-      font-size: 13px;
+      padding-top: 22px;
+      margin-top: 38px;
+      color: #b9a98d;
+      font-size: 14px;
     }
 
     @media (max-width: 600px) {
-      main {
-        padding: 28px 20px;
-      }
-
-      h1 {
-        font-size: 30px;
-      }
-
-      .logo {
-        font-size: 42px;
-      }
+      main { padding: 28px 20px; }
+      h1 { font-size: 32px; }
     }
   </style>
 </head>
-
 <body>
   <main>
     <div class="logo">🏺</div>
-
     <h1>Eski Çarşı</h1>
+    <p>Discover the traces of the past and build your own shop.</p>
 
-    <p class="subtitle">
-      Geçmişin izlerini keşfet, kendi dükkânını kur.
-    </p>
+    <hr class="divider">
 
-    <div class="divider"></div>
-
-    <h2>Oyuna Hoş Geldin!</h2>
-
+    <h2>Welcome to the Game!</h2>
     <p>
-      Eski Çarşı, ikinci el eşyalar ve antikalar üzerine
-      kurulu tek oyunculu bir dükkân simülasyon oyunudur.
-      Kendi dükkânını yönet, eşyaları keşfet ve ticaret
-      dünyasında ilerle.
+      Eski Çarşı is a single-player shop simulation game
+      built around second-hand goods and antiques.
+      Manage your own shop, discover unique items,
+      and grow in the world of trading.
     </p>
 
     <div class="links">
-      <a href="privacy.html">Gizlilik Politikası</a>
-      <a href="support.html">Destek ve İletişim</a>
+      <a class="button" href="privacy.html">Privacy Policy</a>
+      <a class="button" href="support.html">Support & Contact</a>
     </div>
 
     <footer>
-      © 2026 Eski Çarşı. Tüm hakları saklıdır.
+      © 2026 Eski Çarşı. All rights reserved.
     </footer>
   </main>
 </body>
